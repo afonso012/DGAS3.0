@@ -1,0 +1,6 @@
+dgas_env/
+checkpoints/
+__pycache__/
+*.wav
+*.flac
+.DS_Store
